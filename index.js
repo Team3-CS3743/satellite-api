@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 3000;
 // cors setup
 //const allowedOrgins = process.env.CORS_ORIGINS?.split(',') ?? [];
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: ["http://localhost:5173", "https://satellite-viewer-cjgd.onrender.com"],
   methods: ['GET'],
   allowedHeaders: ['Content-Type', 'Authorization']
 }));
