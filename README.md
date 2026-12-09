@@ -1,3 +1,3 @@
-# This is the front end of our application.
+# This is the API of our application
 
-It is built with Vite, and uses Cesium.js as the globe and rendering engine, and Satellite.js for the orbital calculations. The UI overlays are built in React.js
+This API is built with Express.js, and connects to our PostgreSQL database running on render.com
